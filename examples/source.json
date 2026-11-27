@@ -1,0 +1,7 @@
+{
+  "sourceId": "sample-one",
+  "title": "Tokenize command export",
+  "context": "Choose the language keyword rule",
+  "reference": "Example language guide, section 2",
+  "source": "LET total = 007; // retained comment\r\nif total >= 2 && true { set label = \"ready\\nnow\"; }\n"
+}

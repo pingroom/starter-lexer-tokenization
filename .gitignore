@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+/.pingroom/
+/.lexer/
+/config.json
+/source.json
+.DS_Store
